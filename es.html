@@ -1,148 +1,64 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Pablo Derbez Loret de Mola">
-<title>Moción de orden</title>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<title>Moción de Orden</title>
 <style>
   @page { size: Letter; margin: 0.75in 1in; }
   html, body { margin: 0; padding: 0; }
-  body {
-    font-family: "Crimson Text", "Liberation Serif", serif;
-    font-size: 12.5pt;
-    line-height: 1.32;
-    color: #1a1a1a;
-  }
-  .title {
-    text-align: center;
-    font-size: 28pt;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    margin: 0.1in 0 0.04in;
-    font-weight: 400;
-  }
-  .subtitle {
-    text-align: center;
-    font-style: italic;
-    font-size: 13pt;
-    margin: 0 0 0.12in;
-  }
-  .rule {
-    border: none;
-    border-top: 0.75pt solid #1a1a1a;
-    border-bottom: 0.75pt solid #1a1a1a;
-    height: 2pt;
-    width: 2.4in;
-    margin: 0 auto 0.2in;
-  }
-  h2 {
-    text-align: center;
-    font-weight: 600;
-    font-size: 11.5pt;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    margin: 0.2in 0 0;
-  }
-  h3 {
-    text-align: center;
-    font-weight: 400;
-    font-style: italic;
-    font-size: 12.5pt;
-    margin: 0 0 0.09in;
-  }
-  ol.sections {
-    margin: 0;
-    padding-left: 0;
-    list-style: none;
-    counter-reset: sec;
-  }
-  ol.sections > li {
-    counter-increment: sec;
-    position: relative;
-    padding-left: 0.34in;
-    margin: 0 0 0.06in;
-    text-align: left;
-  }
-  ol.sections > li::before {
-    content: counter(sec) ".";
-    position: absolute;
-    left: 0;
-  }
-  ol.sub {
-    margin: 0.05in 0 0;
-    padding-left: 0;
-    list-style: none;
-    counter-reset: subsec;
-  }
-  ol.sub > li {
-    counter-increment: subsec;
-    position: relative;
-    padding-left: 0.4in;
-    margin: 0 0 0.04in;
-  }
-  ol.sub > li::before {
-    content: counter(subsec, lower-roman) ".";
-    position: absolute;
-    left: 0.06in;
-  }
-
-  @media screen {
-    body { max-width: 640px; margin: 0 auto; padding: 48px 24px 64px; background: #fbfaf7; }
-  }
-  .links { text-align:center; font-size:11pt; margin: 0 0 0.3in; letter-spacing:0.04em; }
-  .links a { color:#1a1a1a; }
-  @media print { .links { display:none; } }
+  body { font-family: "Crimson Text", "Liberation Serif", serif; font-size: 12.5pt; line-height: 1.32; color: #1a1a1a; }
+  .title { text-align: center; font-size: 28pt; letter-spacing: 0.14em; text-transform: uppercase; margin: 0.1in 0 0.04in; font-weight: 400; }
+  .subtitle { text-align: center; font-style: italic; font-size: 13pt; margin: 0 0 0.12in; }
+  .rule { border: none; border-top: 0.75pt solid #1a1a1a; border-bottom: 0.75pt solid #1a1a1a; height: 2pt; width: 2.4in; margin: 0 auto 0.2in; }
+  h2 { text-align: center; font-weight: 600; font-size: 11.5pt; letter-spacing: 0.16em; text-transform: uppercase; margin: 0.2in 0 0; }
+  h3 { text-align: center; font-weight: 400; font-style: italic; font-size: 12.5pt; margin: 0 0 0.09in; }
+  ol.sections { margin: 0; padding-left: 0; list-style: none; counter-reset: sec; }
+  ol.sections > li { counter-increment: sec; position: relative; padding-left: 0.34in; margin: 0 0 0.06in; text-align: left; }
+  ol.sections > li::before { content: counter(sec) "."; position: absolute; left: 0; }
+  ol.sub { margin: 0.05in 0 0; padding-left: 0; list-style: none; counter-reset: subsec; }
+  ol.sub > li { counter-increment: subsec; position: relative; padding-left: 0.4in; margin: 0 0 0.04in; }
+  ol.sub > li::before { content: counter(subsec, lower-roman) "."; position: absolute; left: 0.06in; }
+  .credit { margin-top: 0.5in; text-align: center; font-style: italic; font-size: 10pt; color: #555; }
+  .links { text-align: center; font-size: 11pt; margin: 0 0 0.3in; letter-spacing: 0.04em; }
+  .links a { color: #1a1a1a; }
+  @media screen { body { max-width: 640px; margin: 0 auto; padding: 48px 24px 64px; background: #fbfaf7; } }
+  @media print { .links { display: none; } }
 </style>
 </head>
 <body>
-  <div class="title">Moción de Orden</div>
-  <div class="subtitle">Constitución del juego</div>
-  <hr class="rule">
-  <div class="links"><a href="mocion_de_orden.pdf">PDF</a> &middot; <a href="index.html">English</a></div>
-
-  <h2>Artículo I</h2>
-  <h3>Del jugador inicial</h3>
-  <ol class="sections">
-    <li>Antes de que empiece el juego, todos pueden postularse para ser el jugador inicial.</li>
-    <li>El jugador con más votos es el jugador inicial, y el juego avanza en el sentido de las manecillas del reloj.</li>
-    <li>La mesa puede elegir cualquier método para desempatar.</li>
-  </ol>
-
-  <h2>Artículo II</h2>
-  <h3>Del número de turnos</h3>
-  <ol class="sections">
-    <li>El número de turnos es igual al doble del número de jugadores menos uno.</li>
-  </ol>
-
-  <h2>Artículo III</h2>
-  <h3>Del juez</h3>
-  <ol class="sections">
-    <li>El último jugador en el orden de turnos es el juez, y puede decidir cómo interpretar una ley si hay un desacuerdo.</li>
-  </ol>
-
-  <h2>Artículo IV</h2>
-  <h3>Del turno</h3>
-  <ol class="sections">
-    <li>Cada turno consta de las siguientes fases:
-      <ol class="sub">
-        <li>El jugador en turno puede proponer una moción. Una moción consiste en un cambio al texto de estas reglas.</li>
-        <li>Después, hay un reloj de 3 minutos en el que los jugadores pueden discutir.</li>
-        <li>Luego, todos deben votar la moción.</li>
-        <li>Si la moción se aprueba, hagan ese cambio en este reglamento.</li>
-      </ol>
-    </li>
-  </ol>
-
-  <h2>Artículo V</h2>
-  <h3>Del final del juego</h3>
-  <ol class="sections">
-    <li>Cuando terminen todos los turnos, el juez gana.</li>
-    <li>Cuando termine este juego, escriban los nombres de los jugadores al reverso.</li>
-    <li>Si este grupo vuelve a jugar, usen este mismo reglamento.</li>
-  </ol>
-<div class="credit" style="margin-top:0.5in;text-align:center;font-style:italic;font-size:10pt;color:#555;">Diseñado por Pablo Derbez Loret de Mola</div>
+<div class="title">Moción de Orden</div>
+<div class="subtitle">Constitución del juego</div>
+<hr class="rule">
+<div class="links"><a href="mocion_de_orden.pdf">PDF</a> &middot; <a href="index.html">English</a></div>
+<h2>Artículo I</h2>
+<h3>Del juez</h3>
+<ol class="sections">
+<li>Antes de que empiece el juego, todos pueden postularse para ser el juez.</li>
+<li>El jugador con más votos es el juez. El juego empieza con el jugador a la izquierda del juez y avanza en el sentido de las manecillas del reloj.</li>
+<li>La mesa puede elegir cualquier método para desempatar.</li>
+<li>El juez conduce el juego: toma el tiempo de las discusiones, llama a votar y demás.</li>
+<li>El juez puede decidir cómo interpretar una ley si hay un desacuerdo.</li>
+</ol>
+<h2>Artículo II</h2>
+<h3>Del número de turnos</h3>
+<ol class="sections">
+<li>El número de turnos es igual al doble del número de jugadores menos uno.</li>
+</ol>
+<h2>Artículo III</h2>
+<h3>Del turno</h3>
+<ol class="sections">
+<li>Cada turno consta de las siguientes fases:<ol class="sub"><li>El jugador en turno puede proponer una moción. Una moción consiste en un cambio al texto de estas reglas.</li><li>Luego, el jugador tiene 30 segundos para presentar su moción.</li><li>Después, hay 30 segundos en los que los jugadores pueden discutir.</li><li>Luego, todos deben votar la moción.</li><li>Si la moción se aprueba, hagan ese cambio en este reglamento.</li></ol></li>
+</ol>
+<h2>Artículo IV</h2>
+<h3>Del final del juego</h3>
+<ol class="sections">
+<li>Cuando terminen todos los turnos, el juez gana.</li>
+<li>Cuando termine este juego, escriban los nombres de los jugadores al reverso.</li>
+<li>Si este grupo vuelve a jugar, usen este mismo reglamento.</li>
+</ol>
+<div class="credit">Diseñado por Pablo Derbez Loret de Mola</div>
 </body>
 </html>
